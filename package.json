@@ -1,0 +1,13 @@
+{
+  "name": "movie-booking-system",
+  "version": "1.0.0",
+  "description": "Simple TypeScript OOP Movie Ticket Booking System",
+  "main": "build/script.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

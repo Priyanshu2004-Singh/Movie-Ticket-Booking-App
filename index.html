@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Movie Ticket Booking</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Movie Ticket Booking</h1>
+
+      <section class="movie-selection">
+        <div class="col">
+          <label for="theaterSelect">Select Theater</label>
+          <select id="theaterSelect"></select>
+
+          <label for="movieSelect">Select Movie</label>
+          <select id="movieSelect"></select>
+        </div>
+
+        <div class="col">
+          <label for="userName">Your Name</label>
+          <input id="userName" placeholder="Full name" />
+
+          <label for="userEmail">Your Email</label>
+          <input id="userEmail" placeholder="email@example.com" />
+        </div>
+
+        <div class="col">
+          <label>Selected Seats</label>
+          <div id="selectedList">None</div>
+
+          <label for="seatCount">Or choose number of seats</label>
+          <input id="seatCount" type="number" min="1" value="1" />
+
+          <div class="actions">
+            <button id="bookBtn" class="btn primary">Book Ticket</button>
+            <button id="cancelBtn" class="btn">Cancel Last Booking</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="moviesGrid" class="movies-grid"></section>
+
+      <div id="result" class="result" aria-live="polite"></div>
+    </main>
+
+    <script src="build/script.js"></script>
+  </body>
+</html>
